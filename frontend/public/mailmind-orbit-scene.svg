@@ -1,0 +1,83 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="1070" y1="52" x2="227" y2="792" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FAEFE4"/>
+      <stop offset="0.48" stop-color="#E0CBB9"/>
+      <stop offset="1" stop-color="#A7856B"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(607 435) rotate(90) scale(316)">
+      <stop stop-color="#FFF7F1" stop-opacity="0.92"/>
+      <stop offset="0.55" stop-color="#ECDACE" stop-opacity="0.84"/>
+      <stop offset="1" stop-color="#D6B79E" stop-opacity="0.2"/>
+    </radialGradient>
+    <linearGradient id="ground" x1="244" y1="809" x2="964" y2="667" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8D654D"/>
+      <stop offset="1" stop-color="#C7A58B"/>
+    </linearGradient>
+    <linearGradient id="card" x1="553" y1="286" x2="699" y2="602" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C9A88E"/>
+      <stop offset="1" stop-color="#876451"/>
+    </linearGradient>
+    <filter id="blur" x="108" y="65" width="978" height="770" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+    <filter id="shadow" x="397" y="177" width="412" height="510" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#3C241B" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" rx="42" fill="url(#bg)"/>
+  <rect width="1200" height="900" rx="42" fill="url(#sun)" opacity="0.9"/>
+
+  <g opacity="0.45">
+    <path d="M24 676C130 604 217 559 285 541C375 517 430 546 499 579C593 625 656 650 733 638C813 624 889 557 1028 540C1093 532 1144 539 1176 548V900H24V676Z" fill="#9B725B"/>
+    <path d="M0 711C82 657 135 636 209 636C285 636 340 669 434 716C520 759 592 785 686 779C794 772 877 714 984 688C1068 667 1133 675 1200 711V900H0V711Z" fill="url(#ground)"/>
+  </g>
+
+  <g filter="url(#blur)" opacity="0.42">
+    <circle cx="354" cy="286" r="104" fill="#FFF4EC"/>
+    <circle cx="878" cy="259" r="86" fill="#FAF1E8"/>
+    <circle cx="239" cy="536" r="50" fill="#F4E4D7"/>
+    <circle cx="971" cy="544" r="66" fill="#F1DDCE"/>
+  </g>
+
+  <g opacity="0.88">
+    <circle cx="600" cy="435" r="248" fill="url(#sun)" stroke="rgba(255,255,255,0.35)" stroke-width="3"/>
+    <circle cx="600" cy="435" r="214" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.28)" stroke-width="2"/>
+  </g>
+
+  <g opacity="0.9">
+    <circle cx="340" cy="452" r="48" fill="rgba(255,255,255,0.45)" stroke="rgba(255,255,255,0.6)"/>
+    <circle cx="866" cy="395" r="56" fill="rgba(255,255,255,0.36)" stroke="rgba(255,255,255,0.6)"/>
+    <circle cx="818" cy="560" r="34" fill="rgba(255,255,255,0.36)" stroke="rgba(255,255,255,0.6)"/>
+    <circle cx="452" cy="601" r="26" fill="rgba(255,255,255,0.32)" stroke="rgba(255,255,255,0.55)"/>
+    <circle cx="734" cy="263" r="24" fill="rgba(255,255,255,0.32)" stroke="rgba(255,255,255,0.55)"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="468" y="238" width="270" height="389" rx="28" fill="url(#card)"/>
+    <rect x="495" y="282" width="216" height="137" rx="18" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.24)"/>
+    <path d="M528 338H677L602 384L528 338Z" fill="#FAF2E8"/>
+    <path d="M528 338V364C528 373.941 536.059 382 546 382H659C668.941 382 677 373.941 677 364V338" fill="rgba(255,255,255,0.18)" stroke="rgba(255,255,255,0.22)"/>
+    <rect x="515" y="456" width="176" height="22" rx="11" fill="rgba(255,255,255,0.22)"/>
+    <rect x="515" y="492" width="146" height="14" rx="7" fill="rgba(255,255,255,0.18)"/>
+    <rect x="515" y="518" width="115" height="14" rx="7" fill="rgba(255,255,255,0.18)"/>
+    <rect x="515" y="561" width="126" height="32" rx="16" fill="#201816"/>
+    <rect x="650" y="561" width="41" height="32" rx="16" fill="rgba(255,255,255,0.3)"/>
+  </g>
+
+  <g opacity="0.95">
+    <rect x="254" y="300" width="176" height="118" rx="24" fill="rgba(39,28,26,0.74)"/>
+    <rect x="272" y="323" width="92" height="14" rx="7" fill="rgba(255,255,255,0.72)"/>
+    <rect x="272" y="351" width="126" height="10" rx="5" fill="rgba(255,255,255,0.26)"/>
+    <rect x="272" y="372" width="140" height="10" rx="5" fill="rgba(255,255,255,0.26)"/>
+    <rect x="272" y="395" width="86" height="24" rx="12" fill="#F4E2D3"/>
+
+    <rect x="808" y="298" width="170" height="108" rx="24" fill="rgba(255,255,255,0.66)"/>
+    <rect x="828" y="320" width="118" height="14" rx="7" fill="#271D1B"/>
+    <rect x="828" y="348" width="130" height="10" rx="5" fill="rgba(39,29,27,0.22)"/>
+    <rect x="828" y="370" width="84" height="24" rx="12" fill="#271D1B"/>
+  </g>
+
+  <rect x="93" y="93" width="1014" height="714" rx="36" stroke="rgba(255,255,255,0.18)" stroke-width="2"/>
+</svg>

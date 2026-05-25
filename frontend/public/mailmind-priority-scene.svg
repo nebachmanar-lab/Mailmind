@@ -1,0 +1,41 @@
+<svg width="480" height="740" viewBox="0 0 480 740" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="panel" x1="36" y1="32" x2="410" y2="706" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0E8DF"/>
+      <stop offset="0.58" stop-color="#B9A69A"/>
+      <stop offset="1" stop-color="#6E574B"/>
+    </linearGradient>
+    <linearGradient id="shoe" x1="126" y1="321" x2="299" y2="469" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2E2A31"/>
+      <stop offset="1" stop-color="#938178"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(278 264) rotate(109.064) scale(287.868 273.863)">
+      <stop stop-color="#FFF8F3"/>
+      <stop offset="1" stop-color="#FFF8F3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="480" height="740" rx="28" fill="url(#panel)"/>
+  <rect width="480" height="740" rx="28" fill="url(#halo)" opacity="0.72"/>
+
+  <rect x="36" y="36" width="408" height="668" rx="26" fill="rgba(44,32,29,0.14)" stroke="rgba(255,255,255,0.28)"/>
+
+  <text x="64" y="106" fill="#FAF1E7" font-family="Arial, sans-serif" font-size="42" font-weight="700">MAIL</text>
+  <text x="64" y="144" fill="#F6EEE8" font-family="Arial, sans-serif" font-size="20" letter-spacing="4">PRIORITY STACK</text>
+
+  <rect x="62" y="188" width="356" height="340" rx="34" fill="rgba(242,234,225,0.62)"/>
+  <ellipse cx="216" cy="445" rx="138" ry="42" fill="rgba(36,24,20,0.18)"/>
+
+  <path d="M118 413C145 368 180 339 215 335C247 330 277 343 320 361C345 372 359 382 371 398C342 395 321 406 292 434C271 454 252 469 224 479C189 492 152 483 118 413Z" fill="url(#shoe)"/>
+  <path d="M155 405C181 391 200 384 226 385C251 386 279 394 319 411" stroke="#DED2C8" stroke-width="9" stroke-linecap="round"/>
+  <path d="M156 434C191 455 214 463 248 457C274 453 297 438 329 403" stroke="#201816" stroke-opacity="0.55" stroke-width="7" stroke-linecap="round"/>
+
+  <rect x="62" y="560" width="278" height="72" rx="22" fill="rgba(245,236,228,0.72)" stroke="rgba(255,255,255,0.35)"/>
+  <text x="86" y="604" fill="#2A201E" font-family="Arial, sans-serif" font-size="28" font-weight="700">8 urgent threads</text>
+  <circle cx="394" cy="596" r="34" fill="#221917"/>
+  <path d="M382 596H406" stroke="#F6EEE6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M394 584V608" stroke="#F6EEE6" stroke-width="4" stroke-linecap="round"/>
+
+  <rect x="286" y="78" width="118" height="30" rx="15" fill="rgba(32,24,22,0.58)"/>
+  <text x="316" y="99" fill="#F8EFE6" font-family="Arial, sans-serif" font-size="14" letter-spacing="3">AI VIEW</text>
+</svg>
