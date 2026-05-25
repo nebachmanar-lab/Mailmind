@@ -1,3 +1,4 @@
+
 'use client'
 
 import Link from 'next/link'
@@ -8,8 +9,8 @@ import NeonMailCloud from './NeonMailCloud'
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen pt-28 sm:pt-32">
-      <div className="section-shell pb-16">
+    <section className="relative min-h-screen pt-24 sm:pt-28">
+      <div className="section-shell pb-12">
         <motion.div
           initial={false}
           animate={{ opacity: 1, y: 0 }}
@@ -29,7 +30,7 @@ export default function Hero() {
                 than you.
               </h1>
               <p className="mt-7 max-w-lg text-lg leading-8 text-[var(--muted)] sm:text-xl">
-                Reads. Ranks. Replies.
+                Experience the next generation of email intelligence. Mailmind analyzes your communication patterns to prioritize what matters, draft perfect responses, and clear the clutter automatically.
               </p>
 
               <div className="mt-10 flex flex-col gap-4 sm:flex-row">

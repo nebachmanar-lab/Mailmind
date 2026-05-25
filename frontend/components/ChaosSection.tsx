@@ -13,7 +13,7 @@ export default function ChaosSection() {
   return (
     <section id="features" className="relative py-28 sm:py-32">
       <div className="section-shell grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
-        <FloatingGlassCard className="p-8 sm:p-10" delay={0.05}>
+        <FloatingGlassCard className="flex flex-col justify-center p-8 sm:p-10" delay={0.05}>
           <p className="eyebrow text-xs">Inbox Chaos</p>
           <h2 className="mt-5 max-w-xl text-4xl font-medium leading-tight tracking-[-0.05em] text-white sm:text-5xl lg:text-6xl">
             Too many messages.
@@ -21,7 +21,7 @@ export default function ChaosSection() {
             Zero mercy.
           </h2>
           <p className="mt-6 max-w-md text-base leading-8 text-white/62 sm:text-lg">
-            Mess in. Order out.
+            Stop drowning in an endless sea of notifications. Our AI engine aggressively filters out the noise, surfacing only the critical threads that require your immediate attention.
           </p>
         </FloatingGlassCard>
 

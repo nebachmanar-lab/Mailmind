@@ -11,13 +11,13 @@ export default function AIEngine() {
   return (
     <section id="ai-engine" className="relative py-28 sm:py-32">
       <div className="section-shell grid gap-10 lg:grid-cols-[0.92fr_1.08fr]">
-        <FloatingGlassCard className="p-8 sm:p-10" delay={0.05}>
+        <FloatingGlassCard className="flex flex-col justify-center p-8 sm:p-10" delay={0.05}>
           <p className="eyebrow text-xs">AI Engine</p>
           <h2 className="mt-5 max-w-xl text-4xl font-medium leading-tight tracking-[-0.05em] text-white sm:text-5xl lg:text-6xl">
             Thinks in one pass.
           </h2>
           <p className="mt-6 max-w-md text-base leading-8 text-white/62 sm:text-lg">
-            Subject. Signal. Reply.
+            Our core engine processes every incoming message in real-time. By understanding context rather than just keywords, it identifies priority, sentiment, and required actions in a single pass.
           </p>
         </FloatingGlassCard>
 

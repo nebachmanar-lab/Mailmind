@@ -33,15 +33,13 @@ export default function PrioritySection() {
           </div>
         </FloatingGlassCard>
 
-        <FloatingGlassCard className="p-8 sm:p-10" delay={0.12}>
+        <FloatingGlassCard className="flex flex-col justify-center p-8 sm:p-10" delay={0.12}>
           <p className="eyebrow text-xs">Priority</p>
           <h2 className="mt-5 max-w-lg text-4xl font-medium leading-tight tracking-[-0.05em] text-white sm:text-5xl lg:text-6xl">
             Guard your attention.
           </h2>
           <p className="mt-6 max-w-md text-base leading-8 text-white/62 sm:text-lg">
-            Hot mail stays loud.
-            <br />
-            Noise goes dim.
+            Regain control of your workday. Mailmind's priority system assigns dynamic scores to every thread, ensuring that urgent requests always rise to the top while background noise politely fades away.
           </p>
         </FloatingGlassCard>
       </div>

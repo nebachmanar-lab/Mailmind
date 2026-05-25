@@ -19,6 +19,9 @@ export default function FinalCTA() {
                 <br />
                 Start deciding.
               </h2>
+              <p className="mt-10 max-w-lg text-lg leading-8 text-white/62 sm:text-xl">
+                Join thousands of professionals who have reclaimed their time and focus. Start your journey towards a zero-effort inbox today.
+              </p>
 
               <div className="mt-10 flex flex-col gap-4 sm:flex-row">
                 <motion.div whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.98 }}>

@@ -9,11 +9,14 @@ export default function SecuritySection() {
   return (
     <section id="security" className="relative py-28 sm:py-32">
       <div className="section-shell grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
-        <FloatingGlassCard className="p-8 sm:p-10" delay={0.05}>
+        <FloatingGlassCard className="flex flex-col justify-center p-8 sm:p-10" delay={0.05}>
           <p className="eyebrow text-xs">Security</p>
           <h2 className="mt-5 max-w-lg text-4xl font-medium leading-tight tracking-[-0.05em] text-white sm:text-5xl lg:text-6xl">
             Private by default.
           </h2>
+          <p className="mt-6 max-w-md text-base leading-8 text-white/62 sm:text-lg">
+            Your privacy is our highest priority. All message analysis is performed using industry-standard encryption, ensuring that your sensitive business data remains strictly confidential and secure.
+          </p>
         </FloatingGlassCard>
 
         <FloatingGlassCard className="overflow-hidden p-4 sm:p-6" delay={0.12}>
